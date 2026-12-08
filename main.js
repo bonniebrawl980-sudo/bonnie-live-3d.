@@ -60,7 +60,7 @@ ball('boot right', blue, [.22,-1.27,.08], [.22,.13,.29]);
 
 let realModelLoaded=false;
 const loader=new GLTFLoader();
-loader.load('./assets/bonnie.glb', gltf=>{
+loader.load('./bonnie_geo.glb', gltf=>{
   group.clear();
   const model=gltf.scene;
   model.position.set(0,-1.35,0);
