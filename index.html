@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#170d2d">
+  <title>Bonnie Live 3D</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.161.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.161.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="brand"><span class="spark">✦</span><div><strong>BONNIE LIVE 3D</strong><small>PERSONAGEM INTERATIVA</small></div></div>
+      <span class="status"><i></i> PRÉVIA LOCAL</span>
+    </header>
+
+    <section class="stage" aria-label="Cena 3D da Bonnie">
+      <div class="stage-label">PALCO 3D</div>
+      <div id="scene"></div>
+      <div class="hint" id="hint">Prévia inicial • modelo demonstrativo</div>
+    </section>
+
+    <section class="panel">
+      <div class="section-title">CONTROLES DA BONNIE</div>
+      <div class="buttons">
+        <button id="idleBtn" class="selected">🌟 Parada</button>
+        <button id="talkBtn">💬 Falando</button>
+        <button id="giftBtn">🎁 Agradecer</button>
+      </div>
+      <div class="voice-row">
+        <label for="phrase">Fala de teste</label>
+        <textarea id="phrase" rows="2">Oiii! Obrigada pelo presente! Você é demais!</textarea>
+        <button id="speakBtn" class="primary">▶ Ouvir a Bonnie</button>
+      </div>
+      <p class="note" id="message">Esta é uma base de teste. O modelo definitivo da Bonnie será adicionado depois.</p>
+    </section>
+    <footer>Projeto experimental • A conexão com o TikTok ainda não está ativada.</footer>
+  </main>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
